@@ -1,36 +1,31 @@
-# Hangman Game – Python
+
+# Stock Portfolio Tracker – Python
 
 ## About the Project
-Hangman is a simple word-guessing game developed using Python. The computer selects a random word, and the player tries to guess it one letter at a time.
+A simple Python program to calculate total stock investment based on stock prices and quantities.
 
 ## Features
-- Random word selection.
-- Five predefined words.
-- Six incorrect attempts.
-- Displays correctly guessed letters.
-- Shows win or lose messages.
+- Stores stock names and prices.
+- Accepts stock name and quantity.
+- Calculates individual investment.
+- Calculates total investment for multiple stocks.
 
 ## Technologies Used
 - Python
 - Python IDLE
 
 ## Concepts Used
-- Random module
-- Lists
-- Strings
+- Dictionary
+- Variables
 - While loop
-- For loop
-- If-else statements
 - User input
+- Arithmetic operations
 
 ## How to Run
-1. Download the project files.
-2. Open `main.py` using Python IDLE.
-3. Press F5 to run the program.
-4. Start guessing the letters!
+1. Download the project.
+2. Open main.py in Python IDLE.
+3. Press F5 to run.
+4. Enter stock names and quantities.
 
-## Project Type
-CodAlpha Python Programming Internship Project.
-
-## Author
-Python Programming Intern
+## Project
+CodeAlpha Python Programming Internship.
