@@ -1,6 +1,8 @@
 # CodeAlpha Python Projects
 
-This repository contains three Python projects developed as part of the CodeAlpha Python Programming Internship.
+This repository contains four Python projects developed as part of the CodeAlpha Python Programming Internship.
+
+---
 
 ## Project 1: Hangman Game
 
@@ -11,7 +13,7 @@ A simple word-guessing game where the computer selects a random word and the pla
 - Random word selection.
 - Five predefined words.
 - Six incorrect attempts.
-- Displays guessed letters.
+- Displays correctly guessed letters.
 - Win and lose messages.
 
 ### Concepts Used
@@ -21,8 +23,8 @@ A simple word-guessing game where the computer selects a random word and the pla
 - If-else statements
 - User input
 
-### Files
-- `1) HangManGame.py`
+### File
+`1) HangManGame.py`
 
 ---
 
@@ -44,8 +46,8 @@ A simple Python program that calculates total investment based on stock prices a
 - While loop
 - Arithmetic operations
 
-### Files
-- `Stock Portfolio Tracker.py`
+### File
+`Stock Portfolio Tracker.py`
 
 ---
 
@@ -56,12 +58,12 @@ A Python program that extracts email addresses from a text file and saves them i
 
 ### Features
 - Reads text from a file.
-- Finds email addresses.
+- Extracts email addresses.
 - Saves extracted emails into a new file.
 - Displays extracted email addresses.
 
 ### Concepts Used
-- Regular expressions (`re`)
+- Regular expressions
 - File handling
 - Reading and writing files
 - For loop
@@ -69,7 +71,30 @@ A Python program that extracts email addresses from a text file and saves them i
 ### Files
 - `TaskAutomation.py`
 - `emails.txt`
-- `extracted_emails.txt` (created when the program runs)
+- `extracted_emails.txt` (generated when the program runs)
+
+---
+
+## Project 4: Basic Chatbot
+
+### About
+A simple rule-based chatbot that interacts with users using predefined replies.
+
+### Features
+- Responds to "hello".
+- Responds to "how are you".
+- Responds to "bye".
+- Displays a default reply for unknown messages.
+
+### Concepts Used
+- Functions
+- If-elif-else statements
+- While loop
+- User input
+- Break statement
+
+### File
+`BasicChatbot.py`
 
 ---
 
@@ -78,8 +103,18 @@ A Python program that extracts email addresses from a text file and saves them i
 - Python IDLE
 - GitHub
 
+## How to Run the Programs
+1. Download the required Python file.
+2. Open it using Python IDLE.
+3. Press F5 to run the program.
+4. Follow the instructions displayed on the screen.
+
+For Project 3, keep `emails.txt` in the same folder as the Python program.
+
+---
+
 ## Internship
 CodeAlpha Python Programming Internship
 
 ## Author
-Python Programming Intern
+Python Programming Intern</
